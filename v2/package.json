@@ -1,0 +1,14 @@
+{
+  "name": "bk-v2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Enhanced Node.js backdoor — encrypted, single-port HTTP+TCP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
